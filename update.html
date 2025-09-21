@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Event</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Event</a>
+    <a href="view.html">View Events</a>
+    <a href="update.html">Update Event</a>
+    <a href="delete.html">Delete Event</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section>
+    <h2>Update Event</h2>
+    <select id="eventSelect"></select><br><br>
+    <input type="text" id="newName" placeholder="New Event Name">
+    <input type="date" id="newDate">
+    <input type="text" id="newLocation" placeholder="New Location">
+    <button onclick="updateEvent()">Update</button>
+    <p id="updateMsg"></p>
+  </section>
+
+  <script src="script.js"></script>
+  <script>loadEventsForUpdate();</script>
+</body>
+</html>

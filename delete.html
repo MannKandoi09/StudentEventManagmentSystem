@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Delete Event</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Event</a>
+    <a href="view.html">View Events</a>
+    <a href="update.html">Update Event</a>
+    <a href="delete.html">Delete Event</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section>
+    <h2>Delete Event</h2>
+    <select id="deleteSelect"></select>
+    <button onclick="deleteEvent()">Delete</button>
+    <p id="deleteMsg"></p>
+  </section>
+
+  <script src="script.js"></script>
+  <script>loadEventsForDelete();</script>
+</body>
+</html>
